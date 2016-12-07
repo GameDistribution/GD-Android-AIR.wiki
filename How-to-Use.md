@@ -1,6 +1,4 @@
-## How to Use
-
-* Initialize GdAPI
+## Initialize GdAPI
 
 ```
 /* jSON Params
@@ -29,7 +27,7 @@ GdAPI.addEventListener(GDEvent.BANNER_RECEIVED,yourFunction3);
 ```
 
 
-* Show Banner
+## Show Banner
 
 There are two types ads which the developer can request for: Interstitial and banner ads.
 
